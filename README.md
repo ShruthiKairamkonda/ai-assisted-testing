@@ -11,3 +11,5 @@ How I use Claude Code, GitHub Copilot, and MCP integrations in QA — with guard
 - Every AI-generated test must fail when the feature breaks (mutation spot-check)
 - Coverage claims measured, never assumed
 By Shruthi Kairamkonda — Senior QA Automation / AI Quality Engineering Architect, Dallas-Fort Worth.
+
+[![CI](https://github.com/ShruthiKairamkonda/ai-assisted-testing/actions/workflows/ci.yml/badge.svg)](https://github.com/ShruthiKairamkonda/ai-assisted-testing/actions/workflows/ci.yml)
